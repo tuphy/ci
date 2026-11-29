@@ -1,0 +1,6 @@
+.git/
+.github/
+.svelte-kit/
+build/
+dist/
+target/
